@@ -18,3 +18,6 @@
 
 ## Desenfoque mediano
 ![alt text](image-4.png)
+
+## Resultado de terminal
+![alt text](image-5.png)
