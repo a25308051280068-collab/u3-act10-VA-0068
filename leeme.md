@@ -21,3 +21,6 @@
 
 ## Resultado de terminal
 ![alt text](image-5.png)
+
+## Resultado de terminal 
+![alt text](image-7.png)
